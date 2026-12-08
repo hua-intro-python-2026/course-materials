@@ -18,7 +18,7 @@ You get the two repositories as e-mail invitations from GitHub. Accept them with
 ## Stuck? Start here
 
 - **[Git, GitHub and VS Code, step by step](https://gfragi.github.io/teaching/intro-python/git-guide/)** (in Greek): setup, cloning, running the checks, commit and push, team pull requests, and what to do when something goes wrong.
-- **A step-by-step guide for every lab:** `LAB_GUIDE.md` in each week's folder ([week 1](week01/LAB_GUIDE.md) · [week 2](week02/LAB_GUIDE.md)). Open it next to the notebook and tick off the steps.
+- **A step-by-step guide for every lab:** `LAB_GUIDE.md` in each week's folder ([week 1](week01/LAB_GUIDE.md) · [week 2](week02/LAB_GUIDE.md) · [week 3](week03/LAB_GUIDE.md)). Open it next to the notebook and tick off the steps.
 - Week 1 exercises: pushes made by the end of Tuesday 1 December count, with no penalty.
 
 ## Getting a lab notebook
